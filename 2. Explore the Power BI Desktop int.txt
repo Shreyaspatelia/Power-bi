@@ -1,0 +1,23 @@
+2. Explore the Power BI Desktop interface and identify the following components: Report View, Data View, Model View, Fields Pane, Visualizations Pane, and Filters Pane. Write a short description (1-2 lines) for each component.
+
+- Report View: Used to create and design interactive reports and dashboards using charts, tables, cards, and other visuals.
+
+- Data View: Allows you to view, explore, and inspect the data stored in your Power BI tables.
+
+- Model View: Used to create and manage relationships between different tables and build the data model.
+
+- Fields Pane: Displays all tables, columns, and measures available in the data model that can be added to visuals.
+
+- Visualizations Pane: Contains different chart types and formatting options used to create and customize visuals.
+
+- Filters Pane: Used to apply filters to visuals, pages, or the entire report to control which data is displayed.
+
+
+
+4. List 3 key differences between Excel Dashboards and Power BI Dashboards, focusing on features or workflows you noticed while exploring Power BI Desktop.
+
+- Data & Relationships: Excel mainly works with worksheets and tables, while Power BI can connect multiple tables and create relationships in Model View.
+
+- Interactivity: Excel dashboards use formulas, PivotTables, and slicers, while Power BI provides highly interactive visuals, cross-filtering, and drill-down features.
+
+- Data Refresh & Visualization: Excel dashboards often require more manual setup and refreshing, while Power BI provides built-in data refresh and a wider range of interactive   visualizations.
